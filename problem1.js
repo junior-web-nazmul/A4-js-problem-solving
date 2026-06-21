@@ -1,5 +1,5 @@
 function totalFine(fare) {
-  if (typeof fare !== "number" || fare < 0) {
+  if (typeof fare !== "number" || fare <= 0) {
     return "Invalid";
   }
   const fine = (fare * 20) / 100;
@@ -7,4 +7,4 @@ function totalFine(fare) {
   const result = fare + fine + extraCharge;
   return result;
 }
-console.log(totalFine(500));
+console.log(totalFine(-0));
